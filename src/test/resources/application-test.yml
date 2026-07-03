@@ -1,0 +1,18 @@
+spring:
+  datasource:
+    url: jdbc:postgresql://localhost:5432/payments_test
+    username: payments
+    password: payments
+  jpa:
+    hibernate:
+      ddl-auto: validate
+  flyway:
+    enabled: true
+
+app:
+  jwt:
+    secret: test-secret-key-minimum-32-characters-long
+    expiration-ms: 3600000
+  withdrawal-review-threshold-cents: 50000
+  seed:
+    enabled: false
